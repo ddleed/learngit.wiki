@@ -1,8 +1,8 @@
-Welcome to the learngit wiki!
+Welcome to the learngit wiki
 
 这是一个git学习笔记
-$ git config --global user.name "Your Name"
-$ git config --global user.email "email@example.com"
+1. $ git config --global user.name "Your Name"
+1. $ git config --global user.email "email@example.com"
 $ mkdir learngit
 $ cd learngit
 $ git init
