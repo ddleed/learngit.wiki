@@ -1,6 +1,24 @@
 Welcome to the learngit wiki
-
 # 这是一个git学习笔记
+* 目录
+* [配置](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [创建版本库](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [版本回退](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [撤销修改](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [删除文件](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [远程仓库](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [分支管理](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [工作区更改暂存](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [团队合作](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [直线log rebase](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [标签管理](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [多仓库同步](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [自定义git](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [忽略列表](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [仓库配置文件](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [用户配置文件](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [git服务器](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+
 ---
 ## 配置
 * $ git config --global user.name "Your Name"
@@ -68,12 +86,13 @@ Welcome to the learngit wiki
 ## 工作区更改暂存
 * $ git stash
 * $ git stash list
+* $ git stash apply
 * $ git stash pop
 * $ git stash apply stash@{0}
 ---
 ## 团队合作
 * $ git remote -v
-* $ git push origin dev
+* $ git push github dev
 * $ git pull
 * $ git branch --set-upstream-to=github/dev dev 或 git branch --set-upstream-to <branch-name> origin/<branch-name>
 * $ git pull
