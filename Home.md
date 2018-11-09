@@ -3,7 +3,7 @@ Welcome to the learngit wiki
 * 目录
 * [配置](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
 * [创建版本库](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
-* [版本回退](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
+* [版本回退](https://github.com/ddleed/learngit/wiki/Home/_edit#创建版本库)
 * [撤销修改](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
 * [删除文件](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
 * [远程仓库](https://github.com/ddleed/learngit/wiki/Home/_edit#%E9%85%8D%E7%BD%AE)
