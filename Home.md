@@ -23,9 +23,11 @@ Welcome to the learngit wiki
 * $ git reflog(查看命令记录,其中包含commit id,用于版本回退)
 
 * $ vim readme.md(添加修改内容保存)
-* if no  $ git add readme.txt
-*   $ git checkout -- readme.txt(丢弃 工作区 的修改)
+* if 
+1. *   $ git add readme.txt
+2. *   $ git reset HEAD readme.txt(把暂存区的修改撤销掉（unstage），重新放回工作区)
+3. *   $ git checkout -- readme.txt(丢弃 工作区 的修改)
 * else
-*   $ git reset HEAD readme.txt(把暂存区的修改撤销掉（unstage），重新放回工作区)
-*   $ git checkout -- readme.txt(丢弃 工作区 的修改)
+1. *   $ git checkout -- readme.txt(丢弃 工作区 的修改)
+
 
