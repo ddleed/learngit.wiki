@@ -96,6 +96,12 @@ Welcome to the learngit wiki
 * $ git push gitee master
 ---
 * $ git config --global color.ui true
+* $ git config --global alias.st status
+* $ git config --global alias.co checkout
+* $ git config --global alias.ci commit
+* $ git config --global alias.br branch
+* $ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+---
 * $ vim .gitignore
 * > # Windows:
 * > Thumbs.db
@@ -113,12 +119,6 @@ Welcome to the learngit wiki
 * > # My configurations:
 * > db.ini
 * > deploy_key_rsa
-* $ git config --global alias.st status
-* $ git config --global alias.co checkout
-* $ git config --global alias.ci commit
-* $ git config --global alias.br branch
-* $ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
----
 * $ cat .git/config 
 * > [core]
 * >     repositoryformatversion = 0
@@ -128,7 +128,7 @@ Welcome to the learngit wiki
 * >     ignorecase = true
 * >     precomposeunicode = true
 * > [remote "origin"]
-* >     url = git@github.com:michaelliao/learngit.git
+* >     url = git@github.com:ddleed/gitstudy.git
 * >     fetch = +refs/heads/*:refs/remotes/origin/*
 * > [branch "master"]
 * >     remote = origin
