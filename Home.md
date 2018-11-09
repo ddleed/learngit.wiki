@@ -2,9 +2,11 @@ Welcome to the learngit wiki
 
 # 这是一个git学习笔记
 ---
+## 配置
 * $ git config --global user.name "Your Name"
 * $ git config --global user.email "email@example.com"
 ---
+## 创建版本库
 * $ mkdir learngit
 * $ cd learngit
 * $ git init
@@ -18,6 +20,7 @@ Welcome to the learngit wiki
 * $ git commit -m "add readme.md"
 * $ git status
 ---
+## 版本回退
 * $ git diff readme.txt
 * $ git log
 * $ git log --pretty=oneline
@@ -25,6 +28,7 @@ Welcome to the learngit wiki
 * $ git reset --hard {commit id}(前5-6位就行,git会自动查找完整id)
 * $ git reflog(查看命令记录,其中包含commit id,用于版本回退)
 ---
+## 撤销修改
 * $ vim readme.md(添加修改内容保存)
 * if 
 1. $ git add readme.txt
@@ -33,6 +37,7 @@ Welcome to the learngit wiki
 * else
 1. $ git checkout -- readme.txt(丢弃 工作区 的修改)
 ---
+## 删除文件
 * $ vim test.txt
 * $ git add test.txt
 * $ git commit -m "add test.txt"
@@ -44,10 +49,12 @@ Welcome to the learngit wiki
 * else
 1. $ git checkout -- test.txt(用版本库里的版本替换工作区的版本，无论工作区是修改还是删除，都可以“一键还原”)
 ---
+## 远程仓库
 * $ ssh-keygen -t rsa -C "youremail@example.com"
 * $ git remote add github git@github.com:ddleed/gitstudy.git(github远程仓库名, 默认origin)
 * $ git push -u github master(master本地仓库分支名, u表示将远程仓库master与本地仓库master绑定,以后可以git push 直接推送)
 ---
+## 分支管理
 * $ git checkout -b dev(-b创建并切换分支, dev一般表示开发分支)
 * $ git branch dev(创建分支dev)
 * $ git checkout master(切换分支)
@@ -58,11 +65,13 @@ Welcome to the learngit wiki
 * $ git merge --no-ff -m "merge with no-ff" dev
 * $ git branch -D dev(强行删除)
 ---
+##工作区暂存
 * $ git stash
 * $ git stash list
 * $ git stash pop
 * $ git stash apply stash@{0}
 ---
+##团队合作
 * $ git remote -v
 * $ git push origin dev
 * $ git pull
@@ -70,11 +79,13 @@ Welcome to the learngit wiki
 * $ git pull
 * $ git checkout -b branch-name origin/branch-name
 ---
+## 直线log rebase
 * $ git rebase
 * $ git log --graph --pretty=oneline --abbrev-commit
 * $ git push github master
 * $ git log --graph --pretty=oneline --abbrev-commit
 ---
+## 标签管理
 * $ git tag v1.0
 * $ git tag
 * $ git log --pretty=oneline --abbrev-commit
@@ -87,6 +98,7 @@ Welcome to the learngit wiki
 * $ git tag -d v0.9
 * $ git push github:refs/tags/v0.9
 ---
+## 多仓库同步
 * $ git remote -v
 * $ git remote rm github
 * $ git remote add github git@github.com:ddleed/gitstudy.git
@@ -95,6 +107,7 @@ Welcome to the learngit wiki
 * $ git push github maste
 * $ git push gitee master
 ---
+## 自定义git
 * $ git config --global color.ui true
 * $ git config --global alias.st status
 * $ git config --global alias.co checkout
@@ -102,6 +115,7 @@ Welcome to the learngit wiki
 * $ git config --global alias.br branch
 * $ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 ---
+## 忽略列表
 * $ vim .gitignore
 * > # Windows:
 * > Thumbs.db
@@ -119,6 +133,8 @@ Welcome to the learngit wiki
 * > # My configurations:
 * > db.ini
 * > deploy_key_rsa
+---
+## 仓库配置文件
 * $ cat .git/config 
 * > [core]
 * >     repositoryformatversion = 0
@@ -135,6 +151,8 @@ Welcome to the learngit wiki
 * >     merge = refs/heads/master
 * > [alias]
 * >     last = log -1
+---
+## 用户配置文件
 * $ cd ~
 * $ cat .gitconfig
 * > [alias]
@@ -146,6 +164,7 @@ Welcome to the learngit wiki
 * >     name = Your Name
 * >     email = your@email.com
 ---
+## git服务器
 * $ sudo apt install git
 * $ sudo adduser git
 * $ vim /home/git/.ssh/authorized_keys
