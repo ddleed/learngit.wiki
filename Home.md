@@ -65,13 +65,13 @@ Welcome to the learngit wiki
 * $ git merge --no-ff -m "merge with no-ff" dev
 * $ git branch -D dev(强行删除)
 ---
-##工作区暂存
+## 工作区更改暂存
 * $ git stash
 * $ git stash list
 * $ git stash pop
 * $ git stash apply stash@{0}
 ---
-##团队合作
+## 团队合作
 * $ git remote -v
 * $ git push origin dev
 * $ git pull
