@@ -8,8 +8,8 @@ Welcome to the learngit wiki
 * $ git init
 * $ touch readme.md
 * $ vim readme.md
-   Git is a version control system.
-   Git is free software.
+*    Git is a version control system.
+*    Git is free software.
 * $ git status
 * $ git add readme.md
 * $ git status
@@ -24,8 +24,8 @@ Welcome to the learngit wiki
 
 * $ vim readme.md(添加修改内容保存)
 * if no  $ git add readme.txt
-  $ git checkout -- readme.txt(丢弃 工作区 的修改)
+*   $ git checkout -- readme.txt(丢弃 工作区 的修改)
 * else
-  $ git reset HEAD readme.txt(把暂存区的修改撤销掉（unstage），重新放回工作区)
-  $ git checkout -- readme.txt(丢弃 工作区 的修改)
+*   $ git reset HEAD readme.txt(把暂存区的修改撤销掉（unstage），重新放回工作区)
+*   $ git checkout -- readme.txt(丢弃 工作区 的修改)
 
