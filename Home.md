@@ -97,14 +97,54 @@ Welcome to the learngit wiki
 ---
 * $ git config --global color.ui true
 * $ vim .gitignore
+* > # Windows:
+* > Thumbs.db
+* > ehthumbs.db
+* > Desktop.ini
+
+* > # Python:
+* > *.py[cod]
+* > *.so
+* > *.egg
+* > *.egg-info
+* > dist
+* > build
+
+* > # My configurations:
+* > db.ini
+* > deploy_key_rsa
 * $ git config --global alias.st status
 * $ git config --global alias.co checkout
 * $ git config --global alias.ci commit
 * $ git config --global alias.br branch
 * $ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 ---
+* $ cat .git/config 
+* > [core]
+* >     repositoryformatversion = 0
+* >     filemode = true
+* >     bare = false
+* >     logallrefupdates = true
+* >     ignorecase = true
+* >     precomposeunicode = true
+* > [remote "origin"]
+* >     url = git@github.com:michaelliao/learngit.git
+* >     fetch = +refs/heads/*:refs/remotes/origin/*
+* > [branch "master"]
+* >     remote = origin
+* >     merge = refs/heads/master
+* > [alias]
+* >     last = log -1
 * $ cd ~
 * $ cat .gitconfig
+* > [alias]
+* >     co = checkout
+* >     ci = commit
+* >     br = branch
+* >     st = status
+* > [user]
+* >     name = Your Name
+* >     email = your@email.com
 ---
 * $ sudo apt install git
 * $ sudo adduser git
@@ -116,7 +156,7 @@ Welcome to the learngit wiki
 * # chmod u+w /etc/sudoers
 * # vi /etc/sudoers
 * 找到这行 root ALL=(ALL) ALL,在他下面添加xxx ALL=(ALL) ALL (这里的xxx是你的用户名)
-> root            ALL=(ALL)                ALL
-> git            ALL=(ALL)                ALL
+* > root            ALL=(ALL)                ALL
+* > git            ALL=(ALL)                ALL
 * # chmod u-w /etc/sudoers
 * $ git clone git@serverip:/home/git/sample.git
